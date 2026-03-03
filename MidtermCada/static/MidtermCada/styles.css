@@ -1,0 +1,94 @@
+/* ── Global ──────────────────────────────────────────── */
+body {
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ── Navbar ──────────────────────────────────────────── */
+.navbar {
+    background-color: #1a1f36;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+/* ── Professor Avatar Circle ─────────────────────────── */
+.professor-avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    flex-shrink: 0;
+}
+
+.professor-avatar.large {
+    width: 80px;
+    height: 80px;
+    font-size: 2rem;
+}
+
+/* ── Professor Cards (index) ─────────────────────────── */
+.professor-card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.professor-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12) !important;
+}
+
+/* ── Department Badge ────────────────────────────────── */
+.dept-badge {
+    background-color: #e0e7ff;
+    color: #4f46e5;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+/* ── Professor Header Card (details) ─────────────────── */
+.professor-header-card {
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #1a1f36, #2d3561);
+    color: #fff;
+}
+
+/* ── Course Card Header ──────────────────────────────── */
+.course-header {
+    background-color: #2d3561;
+    color: #fff;
+    border-radius: 0;
+}
+
+/* ── Grand Total Card ────────────────────────────────── */
+.grand-total-card {
+    border: 2px solid #4f46e5;
+    border-radius: 12px;
+    background-color: #eef2ff;
+}
+
+.grand-total-amount {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #4f46e5;
+}
+
+/* ── Buttons ─────────────────────────────────────────── */
+.btn-primary {
+    background-color: #4f46e5;
+    border-color: #4f46e5;
+}
+
+.btn-primary:hover {
+    background-color: #4338ca;
+    border-color: #4338ca;
+}
